@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T02:16:28Z",
+  "checkedAt": "2026-12-20T08:22:27Z",
   "services": [
     {
       "id": "penpot",
@@ -11,14 +11,14 @@
           "ok": false,
           "http": 502,
           "bytes": 150,
-          "seconds": 0.96,
+          "seconds": 0.81,
           "detail": "HTTP 502"
         },
         "javascript": {
           "ok": false,
           "http": 502,
           "bytes": 150,
-          "seconds": 0.82,
+          "seconds": 0.7,
           "detail": "HTTP 502"
         }
       }
